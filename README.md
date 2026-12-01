@@ -65,8 +65,7 @@ The 2D game is the main project on the `main` branch.
 | `project.godot` | Godot project configuration |
 | `scenes/` | Game scenes, including the habitat, player, and interface |
 | `scripts/` | Gameplay and supporting logic |
-| `art/` and `ui/` | Visual assets and interface resources |
-| `art/` | Original Habitat Zero pixel art, including lunar ground and props |
+| `art/` and `ui/` | Original Habitat Zero artwork and interface resources |
 | `tools/` | Project tools and supporting scripts |
 
 The original 3D prototype is preserved on the separate [`3d-game` branch](https://github.com/rahejaarya/WAAVES/tree/3d-game).
