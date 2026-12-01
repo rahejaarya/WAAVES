@@ -2,7 +2,7 @@
 
 **A 2D top-down lunar habitat survival and research game created by Team WAAVES.**
 
-[**Play Habitat Zero in your browser**](https://sstadi1357.github.io/new-habitat-zero-web/)
+**Browser build temporarily unavailable:** the published export is being refreshed to use the updated original artwork.
 
 ## Overview
 
@@ -16,7 +16,7 @@ Habitat Zero is a student-created educational simulation. Its habitat, mission e
 
 The browser version is available here:
 
-**[Launch Habitat Zero](https://sstadi1357.github.io/new-habitat-zero-web/)**
+The browser export will be relinked after it is rebuilt from the updated source.
 
 ## Gameplay
 
