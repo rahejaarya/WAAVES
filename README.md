@@ -66,7 +66,7 @@ The 2D game is the main project on the `main` branch.
 | `scenes/` | Game scenes, including the habitat, player, and interface |
 | `scripts/` | Gameplay and supporting logic |
 | `art/` and `ui/` | Visual assets and interface resources |
-| `Moonbase/` | Third-party Moonbase tileset and its terms |
+| `art/` | Original Habitat Zero pixel art, including lunar ground and props |
 | `tools/` | Project tools and supporting scripts |
 
 The original 3D prototype is preserved on the separate [`3d-game` branch](https://github.com/rahejaarya/WAAVES/tree/3d-game).
@@ -83,7 +83,7 @@ Created by **Team WAAVES** for the NASA International Space Apps Challenge.
 
 ## Credits and asset terms
 
-The project uses third-party assets and resources that may have their own license conditions. In particular, read the terms included with the assets in `Moonbase/` before using or redistributing them.
+The 2D project's lunar ground, rocks, and craters are original artwork created for Habitat Zero. The 2D project no longer includes the third-party Moonbase asset pack or artwork derived from it.
 
 No project-wide open-source license is currently provided. Unless a specific asset or file has its own license, do not assume that the project's code or artwork may be reused or redistributed.
 
