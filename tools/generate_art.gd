@@ -4,7 +4,7 @@ extends SceneTree
 # Run:  Godot --headless --path . -s res://tools/generate_art.gd
 # Everything is drawn at native resolution: one tile = 16 art pixels. The world is rendered
 # at 320x180 and scaled up 3x as a whole, so every pixel on screen is the same size.
-# The Moonbase sheets (48px tiles) are downsampled 3x to match.
+# Original lunar ground and prop SVGs are maintained in art/ and are not generated from third-party packs.
 # Edit the PNGs by hand afterwards if you like; re-running this script overwrites them.
 
 const SCALE := 1
