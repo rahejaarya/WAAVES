@@ -189,34 +189,9 @@ func _interior_tiles() -> void:
 
 
 func _moon_ground() -> void:
-	# Pulls seamless fill tiles out of the RPG Maker style A2 autotile sheet.
-	# Each A2 autotile is a 96x144 block; its seamless centre is at (24, 72), 48x48.
-	var a2 := Image.load_from_file(ProjectSettings.globalize_path("res://Moonbase/Moon_Tileset_A2.png"))
-	var out := Image.create(48 * 4, 48, false, Image.FORMAT_RGBA8)
-	var blocks := [Vector2i(0, 0), Vector2i(1, 0), Vector2i(0, 1), Vector2i(1, 1)]
-	for i in range(blocks.size()):
-		var origin: Vector2i = blocks[i] * Vector2i(96, 144)
-		out.blit_rect(a2, Rect2i(origin + Vector2i(24, 72), Vector2i(48, 48)), Vector2i(i * 48, 0))
-	_downsample(out).save_png("res://art/moon_ground.png")
-	print("wrote res://art/moon_ground.png")
-	# Rocks and craters sheet, downsampled to the same pixel grid.
-	var b := Image.load_from_file(ProjectSettings.globalize_path("res://Moonbase/Moon_Tileset_B.png"))
-	_downsample(b).save_png("res://art/moonbase_props.png")
-	print("wrote res://art/moonbase_props.png")
-
-
-# 48px-per-tile art -> 16px-per-tile art with hard (on/off) alpha, so it sits on the same
-# pixel grid as everything else.
-func _downsample(source: Image) -> Image:
-	var img := source.duplicate()
-	img.convert(Image.FORMAT_RGBA8)
-	img.resize(img.get_width() / 3, img.get_height() / 3, Image.INTERPOLATE_LANCZOS)
-	for y in range(img.get_height()):
-		for x in range(img.get_width()):
-			var c: Color = img.get_pixel(x, y)
-			c.a = 1.0 if c.a >= 0.5 else 0.0
-			img.set_pixel(x, y, c)
-	return img
+	# Original lunar ground and prop art, created for Habitat Zero.
+	# These SVGs are committed directly and are not derived from third-party tilesets.
+	print("Using original Habitat Zero lunar artwork")
 
 
 # ---------------------------------------------------------------- astronaut
