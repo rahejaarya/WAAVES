@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" path="res://scripts/main.gd" id="1_qkpxi"]
 [ext_resource type="TileSet" path="res://art/habitat_tileset.tres" id="2_5q0nq"]
-[ext_resource type="Texture2D" path="res://art/moonbase_props.png" id="3_dgi5k"]
+[ext_resource type="Texture2D" path="res://art/lunar_props.svg" id="3_dgi5k"]
 [ext_resource type="Script" path="res://scripts/room.gd" id="4_j8jky"]
 [ext_resource type="PackedScene" path="res://scenes/machine.tscn" id="5_kmb1v"]
 [ext_resource type="Script" path="res://scripts/machine.gd" id="6_fuf3a"]
