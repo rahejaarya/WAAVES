@@ -2,8 +2,6 @@
 
 **A 2D top-down lunar habitat survival and research game created by Team WAAVES.**
 
-**Browser build temporarily unavailable:** the published export is being refreshed to use the updated original artwork.
-
 ## Overview
 
 Habitat Zero is an educational game developed for the NASA International Space Apps Challenge. The player takes the role of a crew member living and working in a lunar research habitat.
@@ -14,9 +12,9 @@ Habitat Zero is a student-created educational simulation. Its habitat, mission e
 
 ## Play online
 
-The browser version is available here:
+[Play Habitat Zero in your browser](https://sstadi1357.github.io/new-habitat-zero-web/)
 
-The browser export will be relinked after it is rebuilt from the updated source.
+**Note:** This is the previously published browser export. It has not been rebuilt with the updated artwork in the `main` branch.
 
 ## Gameplay
 
@@ -82,7 +80,9 @@ Created by **Team WAAVES** for the NASA International Space Apps Challenge.
 
 ## Credits and asset terms
 
-The 2D project's lunar ground, rocks, and craters are original artwork created for Habitat Zero. The 2D project no longer includes the third-party Moonbase asset pack or artwork derived from it.
+The previously published browser export credits the Moonbase tileset by TheRealFusion. The pack's terms describe free use and editing, including commercial use, but also state that some included RPG Maker MV/MZ edits may only be used by people who hold the relevant RPG Maker license. Users should review the original pack terms and ensure they have any required license before reusing those assets.
+
+The current `main` branch uses original lunar ground and prop artwork created for Habitat Zero and no longer includes the third-party Moonbase pack or artwork derived from it.
 
 No project-wide open-source license is currently provided. Unless a specific asset or file has its own license, do not assume that the project's code or artwork may be reused or redistributed.
 
