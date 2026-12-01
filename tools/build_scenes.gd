@@ -87,7 +87,7 @@ const OUTSIDE_STATIONS := [
 	["SolarPanels", "solar_station", "solar_station", Vector2(-8, 34)],
 	["Antenna", "eva_station", "eva_station", Vector2(10, 37)],
 ]
-# Regions of art/moonbase_props.png (Moon_Tileset_B downsampled to 16px tiles)
+# Regions of art/lunar_props.svg (original Habitat Zero lunar prop artwork)
 const ROCK_BIG := Rect2i(128, 125, 48, 32)
 const ROCK_SMALL := Rect2i(224, 128, 32, 32)
 const CRATERS := [Rect2i(96, 0, 32, 32), Rect2i(0, 208, 48, 32), Rect2i(16, 0, 16, 16), Rect2i(32, 0, 32, 16), Rect2i(80, 0, 16, 16)]
@@ -729,7 +729,7 @@ func _main_scene(tileset: TileSet) -> Node:
 	rocks_node.y_sort_enabled = true
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 2026
-	var tileset_b: Texture2D = load("res://art/moonbase_props.png")
+	var tileset_b: Texture2D = load("res://art/lunar_props.svg")
 	# Rocks around the edge of the outside area.
 	var rock_count := 0
 	for x in range(OUTSIDE.position.x, OUTSIDE.end.x + 1, 3):
